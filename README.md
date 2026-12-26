@@ -8,7 +8,7 @@
 
 ### What I Do
 
-I operate at the intersection of **AI product, multi-agent engineering, and execution** — taking ambiguous operational bottlenecks and shipping reliable systems that deliver measurable business outcomes.
+I operate at the intersection of **AI product, multi-agent systems, and execution** — getting to the root of ambiguous bottlenecks and turning them into reliable systems that actually solve the problem.
 
 Currently **Technical PM & Project Lead (Intern)** at an AI startup, while studying Information Resource Management at **Yunnan University** (Class of 2029).
 
@@ -30,8 +30,12 @@ Most of my day-to-day work lives in private production repos. Below are smaller 
 - **[qq-local-interface](https://github.com/Ethan-Wang-dev/qq-local-interface)** — Local macOS QQ NT snapshot engine with Python API, JSON/NDJSON protocol, and 24 MCP tools.
 - **[Datus-ai/datus-db-adapters#181](https://github.com/Datus-ai/datus-db-adapters/pull/181)** *(Merged)* — Preserved declared PostgreSQL column types in adapter metadata.
 
-### How I Think About Value
+### How I Solve Problems
 
-- **Problem framing beats model hype:** Start from the actual operational bottleneck, define acceptance criteria, then decide where agents belong.
-- **Production > demos:** Shipping a prototype is cheap; making a multi-agent system reliable, auditable, and cost-controlled under real usage is the actual work.
-- **Open to conversations:** Always happy to connect with founders, AI product/engineering teams, and builders working on high-leverage agent systems.
+- **Start with "why" and root causes:** Separate surface symptoms from the actual bottleneck—across workflows, information flows, and decisions—before building.
+- **Design for human + agent reality:** Pair agent speed and parallelism with human judgment, clear boundaries, and live verification against the real world.
+- **Measure value by solved problems:** Titles and tools expire quickly; what endures is whether the real problem got solved and holds up in production.
+
+---
+
+*Open to connecting with founders, AI teams, and builders working on high-leverage problems.*
