@@ -1,6 +1,6 @@
 # Ethan Wang
 
-**AI Operator — Frame the problem, orchestrate agents, own the verdict.**
+**AI Operator · AI Native Problem Solver** — Frame the problem, orchestrate agents, own the verdict.
 
 [ethanwang.work](https://ethanwang.work) · [X (@EthanWang07X)](https://x.com/EthanWang07X) · [Email](mailto:ethan.wang2007@outlook.com)
 
