@@ -23,12 +23,13 @@ Currently **Technical PM & Project Lead (Intern)** at an AI startup, while study
 
 ### Public Code & Contributions
 
-Most of my day-to-day work lives in private production repos. Below are smaller tools I built to solve my own bottlenecks, plus upstream contributions:
+Most of my day-to-day work lives in private production repos. Below are upstream open-source contributions and smaller tools I built to solve my own bottlenecks:
 
+- **[stablyai/orca](https://github.com/stablyai/orca)** *(3 Merged PRs)* — Fixed Antigravity agent hook lifecycle edge cases across dismissed sessions, sleep-wake process rebinding, and root conversation switches ([`#87292`](https://github.com/stablyai/orca/pull/87292), [`#88019`](https://github.com/stablyai/orca/pull/88019), [`#88304`](https://github.com/stablyai/orca/pull/88304)).
+- **[Datus-ai/datus-db-adapters#181](https://github.com/Datus-ai/datus-db-adapters/pull/181)** *(Merged)* — Preserved declared PostgreSQL column types in adapter metadata.
 - **[EW-Skills](https://github.com/Ethan-Wang-dev/EW-Skills)** — Reusable workflow skills and evaluation playbooks for AI agents.
 - **[wechat-local-interface](https://github.com/Ethan-Wang-dev/wechat-local-interface)** — Local-first, read-only protocol and Python/JSON-NDJSON interface for macOS WeChat data snapshots.
 - **[qq-local-interface](https://github.com/Ethan-Wang-dev/qq-local-interface)** — Local macOS QQ NT snapshot engine with Python API, JSON/NDJSON protocol, and 24 MCP tools.
-- **[Datus-ai/datus-db-adapters#181](https://github.com/Datus-ai/datus-db-adapters/pull/181)** *(Merged)* — Preserved declared PostgreSQL column types in adapter metadata.
 
 ### How I Solve Problems
 
